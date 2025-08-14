@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fa;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.week {
+  background: white;
+  margin: 10px auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  cursor: pointer;
+  max-width: 800px;
+  padding: 10px;
+}
+
+.week h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.tasks {
+  display: none;
+  padding: 10px 0;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  padding: 5px 0;
+}
+
+.task input {
+  margin-right: 10px;
+}
+
+.task a {
+  color: #007bff;
+  text-decoration: none;
+  margin-left: 5px;
+}
+
+.task a:hover {
+  text-decoration: underline;
+}
